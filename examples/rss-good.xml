@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Notes from the workshop</title>
+    <link>https://example.com/</link>
+    <description>Short posts about building small tools.</description>
+    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Reading a feed the way a reader does</title>
+      <link>https://example.com/feeds</link>
+      <guid isPermaLink="false">notes-2</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <enclosure url="https://example.com/audio/feeds.mp3" length="4820011" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>One command, one job</title>
+      <link>https://example.com/one-job</link>
+      <guid isPermaLink="false">notes-1</guid>
+      <pubDate>Sun, 29 Nov 2026 18:30:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

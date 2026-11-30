@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Broken example</title>
+    <description>A feed with the mistakes that show up in real feeds.</description>
+    <item>
+      <title>First post</title>
+      <guid isPermaLink="false">same-id</guid>
+      <pubDate>2026-11-30 09:00:00</pubDate>
+      <enclosure url="/audio/first.mp3" length="1.2 MB" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Second post</title>
+      <guid isPermaLink="false">same-id</guid>
+      <link>/second</link>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
