@@ -9,7 +9,7 @@ Checked against three real public feeds (Python blog, Hacker News, Daring Fireba
 ## Install
 
 ```sh
-python3 -m pip install git+https://github.com/botyoiu852/lumio-feed-doctor
+python3 -m pip install git+https://github.com/lumiocraft/lumio-feed-doctor
 ```
 
 Or from a checkout, without installing:
@@ -127,7 +127,7 @@ The real output has every issue; this is shortened to one. Codes are stable, so 
 ```yaml
 - name: Check the feed
   run: |
-    pip install git+https://github.com/botyoiu852/lumio-feed-doctor
+    pip install git+https://github.com/lumiocraft/lumio-feed-doctor
     feed-doctor https://example.com/feed.xml --check
 ```
 

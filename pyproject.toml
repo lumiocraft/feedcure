@@ -20,8 +20,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/botyoiu852/lumio-feed-doctor"
-Issues = "https://github.com/botyoiu852/lumio-feed-doctor/issues"
+Homepage = "https://github.com/lumiocraft/lumio-feed-doctor"
+Issues = "https://github.com/lumiocraft/lumio-feed-doctor/issues"
 
 [project.scripts]
 feed-doctor = "feeddoctor.cli:main"
