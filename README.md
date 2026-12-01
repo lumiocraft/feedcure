@@ -1,15 +1,15 @@
-# feed-doctor
+# tidings
 
 Check an RSS or Atom feed before subscribers see it broken.
 
-A feed is a contract with software you do not control: podcast apps, readers, aggregators. When a date stops parsing, two items share a guid, or an enclosure length becomes `1.2 MB`, nothing errors on your side and episodes or posts quietly disappear from someone else's app. `feed-doctor` reads the feed the way a reader does and tells you what it cannot use. One command, standard library only.
+A feed is a contract with software you do not control: podcast apps, readers, aggregators. When a date stops parsing, two items share a guid, or an enclosure length becomes `1.2 MB`, nothing errors on your side and episodes or posts quietly disappear from someone else's app. `tidings` reads the feed the way a reader does and tells you what it cannot use. One command, standard library only.
 
 Checked against three real public feeds (Python blog, Hacker News, Daring Fireball): no errors, and two duplicate links in the last one that are worth a look.
 
 ## Install
 
 ```sh
-python3 -m pip install git+https://github.com/lumiocraft/lumio-feed-doctor
+python3 -m pip install git+https://github.com/lumiocraft/lumio-tidings
 ```
 
 Or from a checkout, without installing:
@@ -23,21 +23,21 @@ Python 3.8 or newer. No dependencies outside the standard library.
 ## Use
 
 ```sh
-feed-doctor https://example.com/feed.xml      # fetch and check
-feed-doctor feed.xml                          # check a local file
-feed-doctor feeds/*.xml --check               # exit 1 when an error is found
-feed-doctor https://example.com/feed.xml --json
+tidings https://example.com/feed.xml      # fetch and check
+tidings feed.xml                          # check a local file
+tidings feeds/*.xml --check               # exit 1 when an error is found
+tidings https://example.com/feed.xml --json
 ```
 
 Clean feeds and a broken one:
 
 ```
-$ feed-doctor examples/rss-good.xml examples/atom-good.xml
+$ tidings examples/rss-good.xml examples/atom-good.xml
 examples/rss-good.xml  ok  (rss, 2 entries)
 examples/atom-good.xml  ok  (atom, 1 entries)
 2 feeds checked: 0 errors, 0 warnings
 
-$ feed-doctor examples/rss-broken.xml
+$ tidings examples/rss-broken.xml
 examples/rss-broken.xml  (rss, 2 entries)
   error   channel                missing-feed-link        the channel has no <link>
   error   item 1                 bad-date                 date cannot be read: '2026-11-30 09:00:00'
@@ -127,8 +127,8 @@ The real output has every issue; this is shortened to one. Codes are stable, so 
 ```yaml
 - name: Check the feed
   run: |
-    pip install git+https://github.com/lumiocraft/lumio-feed-doctor
-    feed-doctor https://example.com/feed.xml --check
+    pip install git+https://github.com/lumiocraft/lumio-tidings
+    tidings https://example.com/feed.xml --check
 ```
 
 ## Limits
