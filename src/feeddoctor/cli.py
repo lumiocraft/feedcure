@@ -12,7 +12,7 @@ from .parse import ParseError, load
 from .report import render_json, render_text
 
 DESCRIPTION = "Check an RSS or Atom feed before subscribers see it broken."
-USER_AGENT = "tidings/" + __version__
+USER_AGENT = "feedcure/" + __version__
 ACCEPTED_TYPES = ("xml", "rss", "atom", "rdf")
 EPILOG = """exit codes:
   0  no problems (or only warnings without --strict)
@@ -23,7 +23,7 @@ EPILOG = """exit codes:
 
 def build_parser():
     parser = argparse.ArgumentParser(
-        prog="tidings",
+        prog="feedcure",
         description=DESCRIPTION,
         epilog=EPILOG,
         formatter_class=argparse.RawDescriptionHelpFormatter,
@@ -36,7 +36,7 @@ def build_parser():
     parser.add_argument("--max-bytes", type=int, default=20 * 1024 * 1024, metavar="N", help="stop reading after N bytes (default 20 MB)")
     parser.add_argument("--no-fetch", action="store_true", help="only read local files, never the network")
     parser.add_argument("--quiet", action="store_true", help="only print feeds that have problems")
-    parser.add_argument("--version", action="version", version="tidings " + __version__)
+    parser.add_argument("--version", action="version", version="feedcure " + __version__)
     return parser
 
 
