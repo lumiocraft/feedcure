@@ -24,7 +24,7 @@ Homepage = "https://github.com/lumiocraft/lumio-feedcure"
 Issues = "https://github.com/lumiocraft/lumio-feedcure/issues"
 
 [project.scripts]
-feedcure = "feeddoctor.cli:main"
+feedcure = "feedcure.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

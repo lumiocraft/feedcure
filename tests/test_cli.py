@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
 
-from feeddoctor import cli
+from feedcure import cli
 from tests.fixtures import ATOM_OK, RSS_OK
 
 BROKEN = """<rss version="2.0"><channel><title>t</title><link>https://e.com/</link><description>d</description>

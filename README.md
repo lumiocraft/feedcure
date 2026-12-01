@@ -15,7 +15,7 @@ python3 -m pip install git+https://github.com/lumiocraft/lumio-feedcure
 Or from a checkout, without installing:
 
 ```sh
-PYTHONPATH=src python3 -m feeddoctor https://example.com/feed.xml
+PYTHONPATH=src python3 -m feedcure https://example.com/feed.xml
 ```
 
 Python 3.8 or newer. No dependencies outside the standard library.

@@ -1,6 +1,6 @@
 import unittest
 
-from feeddoctor import parse
+from feedcure import parse
 
 
 RSS = """<?xml version="1.0"?>

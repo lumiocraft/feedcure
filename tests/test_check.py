@@ -1,6 +1,6 @@
 import unittest
 
-from feeddoctor import check, parse
+from feedcure import check, parse
 from tests.fixtures import ATOM_OK, RSS_OK
 
 
