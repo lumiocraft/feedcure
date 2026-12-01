@@ -20,8 +20,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/lumiocraft/lumio-feedcure"
-Issues = "https://github.com/lumiocraft/lumio-feedcure/issues"
+Homepage = "https://github.com/lumiocraft/feedcure"
+Issues = "https://github.com/lumiocraft/feedcure/issues"
 
 [project.scripts]
 feedcure = "feedcure.cli:main"

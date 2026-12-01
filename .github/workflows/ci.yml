@@ -21,6 +21,6 @@ jobs:
         env:
           PYTHONPATH: src
       - name: Check the example feeds
-        run: python -m feeddoctor examples/rss-good.xml examples/atom-good.xml --check
+        run: python -m feedcure examples/rss-good.xml examples/atom-good.xml --check
         env:
           PYTHONPATH: src
