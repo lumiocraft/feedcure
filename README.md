@@ -168,3 +168,7 @@ PYTHONPATH=src python3 -m unittest discover -s tests -v
 ## License
 
 MIT
+
+---
+
+Made by Lumiocraft - https://github.com/lumiocraft
