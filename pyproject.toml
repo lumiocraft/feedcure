@@ -9,7 +9,7 @@ description = "Check an RSS or Atom feed before subscribers see it broken: requi
 readme = "README.md"
 requires-python = ">=3.8"
 license = { text = "MIT" }
-authors = [{ name = "Lumio" }]
+authors = [{ name = "Lumiocraft" }]
 keywords = ["rss", "atom", "feed", "podcast", "validator", "cli"]
 classifiers = [
     "Environment :: Console",
