@@ -49,6 +49,14 @@ examples/rss-broken.xml  (rss, 2 entries)
 1 feed checked: 6 errors, 0 warnings
 ```
 
+## What it looks like
+
+Each image is a rendered card of the tool's real output, produced by running it on the files in `examples/`. Nothing is edited.
+
+![feedcure on two clean feeds](docs/images/clean-feeds.png)
+
+![feedcure on a broken feed](docs/images/broken-feed.png)
+
 ## What it checks
 
 **The document**
