@@ -15,7 +15,7 @@ ATOM_OK = """<?xml version="1.0" encoding="utf-8"?>
   <title>T</title><id>urn:feed:1</id><updated>2026-11-30T12:00:00Z</updated>
   <link href="https://example.com/" rel="alternate"/>
   <link href="https://example.com/atom.xml" rel="self"/>
-  <author><name>Lumio</name></author>
+  <author><name>Lumiocraft</name></author>
   <entry><title>A</title><id>urn:entry:1</id>
     <link href="https://example.com/a" rel="alternate"/>
     <published>2026-11-30T09:00:00Z</published><updated>2026-11-30T09:00:00Z</updated></entry>
