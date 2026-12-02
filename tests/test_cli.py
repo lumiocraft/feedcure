@@ -52,6 +52,11 @@ class CliTests(unittest.TestCase):
         self.assertGreaterEqual(payload["summary"]["errors"], 1)
         self.assertEqual(payload["feeds"][0]["kind"], "rss")
 
+    def test_missing_local_file_is_reported_not_a_traceback(self):
+        code, out, _ = self.run_cli([os.path.join(self.root, "nope.xml")])
+        self.assertEqual(code, 2)
+        self.assertIn("not a local file and not a URL", out)
+
     def test_not_xml_exits_two(self):
         path = self.write("html.xml", "<html><body>hi</body>")
         code, out, _ = self.run_cli([path])

@@ -49,6 +49,10 @@ def read_feed(target, timeout, max_bytes, no_fetch):
         report = Report(target)
         report.add("no-fetch", "error", "--no-fetch was given and this is not a local file")
         return None, report
+    if "://" not in target:
+        report = Report(target)
+        report.add("unreachable", "error", "not a local file and not a URL (needs http:// or https://)")
+        return None, report
     request = urllib.request.Request(
         target,
         headers={

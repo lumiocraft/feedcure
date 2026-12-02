@@ -53,9 +53,19 @@ examples/rss-broken.xml  (rss, 2 entries)
 
 Each image is a rendered card of the tool's real output, produced by running it on the files in `examples/`. Nothing is edited.
 
+**1. The problem: a feed with the mistakes that show up in real feeds** (`examples/rss-broken.xml`)
+
+![examples/rss-broken.xml with the broken lines marked](docs/images/1-input.png)
+
+**2. Run it**: clean feeds pass, the broken one lists every problem
+
 ![feedcure on two clean feeds](docs/images/clean-feeds.png)
 
 ![feedcure on a broken feed](docs/images/broken-feed.png)
+
+**3. Use the result in CI** (`--check` exits 1 on errors, `--json` for scripts)
+
+![feedcure --check with exit code 1, and --json](docs/images/3-result.png)
 
 ## What it checks
 
@@ -153,7 +163,7 @@ The real output has every issue; this is shortened to one. Codes are stable, so 
 PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
 
-29 tests, standard library `unittest`, no network.
+30 tests, standard library `unittest`, no network.
 
 ## License
 
